@@ -9,8 +9,12 @@
 import argparse
 import json
 import os
+import sys
 import time
 from datetime import datetime
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
 
 from device_utils import (
     apply_mjx_overrides_to_playground_cfg,
