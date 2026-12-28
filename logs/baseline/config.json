@@ -18,7 +18,7 @@
   "empirical_normalization": true,
   "experiment_name": "test",
   "load_run": "-1",
-  "max_iterations": 1001,
+  "max_iterations": 51,
   "num_steps_per_env": 40,
   "resume": false,
   "resume_path": null,

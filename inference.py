@@ -15,11 +15,11 @@ from device_utils import (
     rslrl_brax_wrapper_jax_device_rank,
 )
 
+import torch  # до jax: на Windows JAX грузит cuDNN-DLL, конфликтующие с torch
 import jax
 import mujoco
 import mujoco.viewer
 import numpy as np
-import torch
 from mujoco_playground import registry, wrapper_torch
 from rsl_rl.runners import OnPolicyRunner
 
